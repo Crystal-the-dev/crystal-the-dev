@@ -1,17 +1,13 @@
 {
- "key": "5c482c31",
+ "key": "dfdf77ab",
  "stars": 1,
- "contributions": 98,
- "repos": 10,
+ "contributions": 77,
+ "repos": 9,
  "followers": 6,
  "languages": [
   [
    "JavaScript",
-   128452
-  ],
-  [
-   "CSS",
-   2323
+   124281
   ]
  ],
  "days": [
@@ -118,9 +114,13 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
@@ -190,15 +190,6 @@
    "fork": true,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "cocainee.pro",
-   "url": "https://github.com/Crystal-the-dev/cocainee.pro",
-   "text": "Cocainee.pro Source code",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
